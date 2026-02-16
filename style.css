@@ -1,0 +1,112 @@
+.phone {
+    height: 90vh;
+    width: 60vh;
+    background-color: black;
+    margin-left: 50px;
+    margin-top: 30px;
+    border-radius: 40px;
+    border: 5px solid gray;
+}
+.main {
+    display: flex;
+}
+.emer {
+    color: white;
+    text-align: center;
+    font-size: 25px;
+}
+#call {
+   display: flex;
+   justify-self: center;
+   margin-top: 10vh;
+   background-color: rgb(28, 230, 28);
+}
+#callj {
+   display: flex;
+   justify-self: center;
+   margin-top: 40vh;
+   background-color: rgb(255, 0, 0);
+}
+#call1 {
+   display: flex;
+   justify-self: center;
+   margin-top: 35vh;
+   background-color: rgb(28, 230, 28);
+}
+#call2 {
+   display: flex;
+   justify-self: center;
+   margin-top: 35vh;
+   background-color: rgb(255, 6, 6);
+}
+#callend {
+    display: block;
+    justify-self: center;
+}
+#callend p {
+    color: white;
+    margin-top: 35vh;
+}
+.options {
+    display: flex;
+    justify-content: space-around;
+}
+.Accept p {
+    color: white;
+    text-align: center;
+    margin-top: 7px;
+}
+.Reject p {
+    text-align: center;
+    color: white;
+    margin-top: 7px;
+}
+.table {
+    margin-top: 20vh;
+}
+.table-wrapper {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+    margin-top: 30px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.delete-btn {
+    background-color: #ff4d4d;
+    color: white;
+    border: none;
+    padding: 5px 10px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: #cc0000;
+}
+
+
+@media screen and (max-width: 960px) {
+  body {
+    background-color: lightblue;
+  }
+  
+  .phone {
+    width: 100%;
+  }
+
+  .main {
+    display: block;
+  }
+}

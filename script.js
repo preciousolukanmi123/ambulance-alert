@@ -1,13 +1,19 @@
-let students = localStorage['students'] ? JSON.parse(localStorage.getItem('students')) : [];
-
-renderTable();
+let students = localStorage['students']
+  ? JSON.parse(localStorage.getItem('students'))
+  : [];
 
 let pendingCaller = null;
+
+// Create the ringtone once
+const myMusic = new Audio("WhatsApp Audio 2025-10-10 at 01.02.41_29b577b3.mp3");
+myMusic.loop = true;
 
 function callAmbu() {
     const nameVal = document.getElementById('name').value;
     const addressVal = document.getElementById('address').value;
     const complainVal = document.getElementById('complaint').value;
+    myMusic.currentTime = 0;
+    myMusic.play();
 
     if (!nameVal || !addressVal || !complainVal) {
         alert("Please fill in all fields.");
@@ -19,6 +25,8 @@ function callAmbu() {
         address: addressVal,
         complain: complainVal
     };
+
+        myMusic.play()
 
     hide.style.display = 'block';
     hide.innerHTML = `
@@ -46,6 +54,8 @@ function callAmbu() {
 }
 
 function stopAm() {
+    myMusic.pause();
+    myMusic.currentTime = 0;
     saveRecord("Stopped");
     location.reload();
 
@@ -63,6 +73,8 @@ function stopAm() {
 }
 
 function acceptCall() {
+    myMusic.pause();
+    myMusic.currentTime = 0;
     saveRecord("Answered");
 
     hide.innerHTML = `
@@ -83,6 +95,9 @@ function acceptCall() {
 }
 
 function rejectCall() {
+    myMusic.pause();
+    myMusic.currentTime = 0;
+
  if (pendingCaller) {
     saveRecord("Not Answered");
 }
